@@ -4,7 +4,7 @@ from tensorflow.keras.models import load_model
 import joblib
 
 ## load all required models
-geo_OHE = joblib.load('models/geo_OHE.joblib')
+geo_OHE = joblib.load('models/geo_ohe.joblib')
 
 gender_label_encoder = joblib.load('models/gender_label_encoder.joblib')
 
