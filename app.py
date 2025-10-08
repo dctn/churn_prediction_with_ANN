@@ -10,7 +10,7 @@ gender_label_encoder = joblib.load('models/gender_label_encoder.joblib')
 
 num_scaler = joblib.load('models/num_scaler.joblib')
 
-ann_model = load_model('models/ann_model.keras')
+ann_model = load_model('models/ann_model.h5')
 
 # title of page
 st.title("Churn prediction using ANN")
